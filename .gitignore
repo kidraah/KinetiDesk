@@ -1,0 +1,8 @@
+.build/
+.build-*/
+build/
+.swiftpm/
+*.xcodeproj/
+.DS_Store
+docs/media/raw/
+build-ui/
