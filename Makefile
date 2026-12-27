@@ -90,6 +90,7 @@ CLT_LIB := /Library/Developer/CommandLineTools/Library/Developer/usr/lib
 TEST_FLAGS := $(if $(wildcard $(CLT_FW)/Testing.framework),-Xswiftc -F$(CLT_FW) -Xlinker -F$(CLT_FW) -Xlinker -rpath -Xlinker $(CLT_FW) -Xlinker -rpath -Xlinker $(CLT_LIB),)
 
 test:
+	@mkdir -p .build
 	swift test $(TEST_FLAGS) 2>&1 | tee .build/test.log | grep -vE '^(◇|↳)' 
 	@grep -q "Test run with .* tests .* passed" .build/test.log || (echo "TESTS FAILED OR DID NOT RUN"; exit 1)
 
