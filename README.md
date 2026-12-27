@@ -1,6 +1,6 @@
 # KinetiDesk
 
-**Free, open-source, local-first workspace restorer and project memory for macOS.**
+**Free, open-source, local-first workspace restorer and project memory for macOS.** kDESK for short: [see it move](https://kidraah.com/kdesk/).
 
 Close the lid on a Friday, open it on Monday, press one button: your editor reopens on the right
 project, your terminals are back in the right folders, your tabs are back, every window lands where it
@@ -65,6 +65,8 @@ window, terminal or tab. Full-screen windows keep their own Space (no private Sp
 Requires macOS 14+ and Swift 6 — Command Line Tools are enough, no Xcode needed.
 
 ```sh
+git clone https://github.com/kidraah/KinetiDesk.git
+cd KinetiDesk
 make install      # build, sign, and install /Applications/KinetiDesk.app
 make run          # install + launch
 make install-cli  # also link kdesk into ~/.local/bin
