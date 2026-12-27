@@ -49,7 +49,7 @@ private struct DayView: View {
     let sessions: [ActivitySession]
 
     /// Set from the visible height so the day fills the view (never below 56 pt per hour).
-    @State private var hourHeight: CGFloat = 64
+    @ViewState private var hourHeight: CGFloat = 64
     private let gutter: CGFloat = 64
 
     private var range: (start: Date, end: Date) {

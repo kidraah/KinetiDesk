@@ -17,7 +17,7 @@ struct MonitorLayoutPreview: View {
     /// Hover a window for its title and size.
     var interactive = true
 
-    @State private var hovered: UUID?
+    @ViewState private var hovered: UUID?
     @Environment(\.colorScheme) private var scheme
     @Environment(\.displayScale) private var pixel
 

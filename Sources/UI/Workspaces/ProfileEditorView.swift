@@ -5,7 +5,7 @@ import SwiftUI
 struct ProfileEditorView: View {
     @Environment(AppState.self) private var state
     @Environment(\.dismiss) private var dismiss
-    @State var profile: WorkspaceProfile
+    @ViewState var profile: WorkspaceProfile
 
     private let symbols: [(String, String)] = [
         ("square.grid.2x2", "Grid"), ("server.rack", "Server"), ("chevron.left.forwardslash.chevron.right", "Code"),

@@ -32,8 +32,8 @@ struct ProjectsView: View {
 
 private struct WeekChart: View {
     @Environment(AppState.self) private var state
-    @State private var data: [Slice] = []
-    @State private var hovered: Date?
+    @ViewState private var data: [Slice] = []
+    @ViewState private var hovered: Date?
 
     struct Slice: Identifiable {
         let day: Date
@@ -131,8 +131,8 @@ private enum SortKey { case name, today, week, lastSeen }
 
 private struct ProjectTable: View {
     @Environment(AppState.self) private var state
-    @State private var key: SortKey = .week
-    @State private var ascending = false
+    @ViewState private var key: SortKey = .week
+    @ViewState private var ascending = false
 
     private let todayW: CGFloat = 72, weekW: CGFloat = 190, seenW: CGFloat = 110, showW: CGFloat = 44
 
@@ -251,7 +251,7 @@ private struct ProjectTable: View {
 private struct KeywordsField: View {
     @Environment(AppState.self) private var state
     let project: DetectedProject
-    @State private var text = ""
+    @ViewState private var text = ""
     @FocusState private var focused: Bool
 
     var body: some View {

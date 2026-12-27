@@ -287,7 +287,7 @@ private struct RunningPane: View {
 private struct ReportPane: View {
     @Environment(AppState.self) private var state
     let report: RestorationReport
-    @State private var showWindows = false
+    @ViewState private var showWindows = false
 
     private var allGood: Bool {
         report.appsRestored == report.appResults.count && report.windowsRestored == report.windowResults.count

@@ -91,7 +91,7 @@ private struct WorkspaceList: View {
 struct WorkspaceActions: View {
     @Environment(AppState.self) private var state
     let profile: WorkspaceProfile
-    @State private var confirmDelete = false
+    @ViewState private var confirmDelete = false
 
     var body: some View {
         Button("Restore…") { state.previewRestore(profile) }

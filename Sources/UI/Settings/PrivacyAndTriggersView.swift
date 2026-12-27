@@ -6,10 +6,10 @@ import SwiftUI
 
 struct PrivacyAndTriggersView: View {
     @Environment(AppState.self) private var state
-    @State private var confirmWipe = false
-    @State private var newDomain = ""
-    @State private var newPattern = ""
-    @State private var patternError = false
+    @ViewState private var confirmWipe = false
+    @ViewState private var newDomain = ""
+    @ViewState private var newPattern = ""
+    @ViewState private var patternError = false
 
     var body: some View {
         GeometryReader { g in

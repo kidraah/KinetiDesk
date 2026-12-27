@@ -101,7 +101,7 @@ struct DeskWell<Content: View>: View {
     var minHeight: CGFloat = 180
     @ViewBuilder var content: Content
     @Environment(\.displayScale) private var scale
-    @State private var width: CGFloat = 0
+    @ViewState private var width: CGFloat = 0
 
     var body: some View {
         let well = content
@@ -135,9 +135,9 @@ private struct ResumeHero: View {
     @Environment(AppState.self) private var state
     let snapshot: ContextSnapshot
 
-    @State private var note = ""
-    @State private var promoting = false
-    @State private var promoteName = ""
+    @ViewState private var note = ""
+    @ViewState private var promoting = false
+    @ViewState private var promoteName = ""
     @FocusState private var noteFocused: Bool
 
     var body: some View {
@@ -263,9 +263,9 @@ private struct ResumeHero: View {
 private struct SnapshotRow: View {
     @Environment(AppState.self) private var state
     let snapshot: ContextSnapshot
-    @State private var promoting = false
-    @State private var name = ""
-    @State private var hovering = false
+    @ViewState private var promoting = false
+    @ViewState private var name = ""
+    @ViewState private var hovering = false
 
     var body: some View {
         HStack(spacing: Space.s) {
@@ -344,7 +344,7 @@ struct ProjectTotalsGroup: View {
     @Environment(AppState.self) private var state
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
     let events: [ActivityEvent]
-    @State private var expanded: Set<String> = []
+    @ViewState private var expanded: Set<String> = []
 
     private struct Row: Identifiable {
         let id: String
